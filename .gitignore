@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Environments and credentials
+.venv/
+venv/
+.env
+*.env
+
+# External code and data (not redistributed)
+array-paper/
+data/
+*.mat
+*.nwb
+*.ns5
+*.ns6
+*.nev
+
+# Generated figure panels
+figures/**/panel.pdf
+figures/**/panel.png
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
