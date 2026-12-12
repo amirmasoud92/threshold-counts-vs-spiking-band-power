@@ -275,6 +275,6 @@ No licence has been specified for this repository yet. The `array_paper` utiliti
 
 ## Contact
 
-Amirmasoud Ahmadi
-Max Planck Institute for Biological Intelligence
+Amirmasoud Ahmadi<br>
+Max Planck Institute for Biological Intelligence<br>
 Amirmasoud.Ahmadi@bi.mpg.de
