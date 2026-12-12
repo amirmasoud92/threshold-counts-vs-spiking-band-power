@@ -94,6 +94,7 @@ threshold-counts-vs-spiking-band-power/
 │   ├── style.py                shared palette and layout helpers
 │   └── figure_N/panel_x/       plotted data (CSV) and plot.py for each data-driven panel
 ├── requirements.txt
+├── LICENSE
 └── README.md
 ```
 
@@ -271,7 +272,7 @@ Please also cite the datasets listed under [Data availability](#data-availabilit
 
 ## License
 
-No licence has been specified for this repository yet. The `array_paper` utilities are a separate project under the MIT licence; they are loaded at run time and not included here.
+This project is released under the [MIT License](LICENSE). The `array_paper` utilities are a separate project, also under the MIT licence; they are loaded at run time and not included here. The datasets are subject to the terms of their own repositories.
 
 ## Contact
 
